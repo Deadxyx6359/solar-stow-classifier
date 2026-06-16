@@ -1,0 +1,641 @@
+scenario_id,description,label,tier
+S04,"tornado warning popped up on my weather app",stow,clear
+S15,"Large trees in the area are snapping, this isn't just a regular thunderstorm",stow,clear
+S18,"Things outside keep moving around and I didn't touch them",stow,implied
+S23,"something heavy just rolled past my window without anyone touching it",stow,implied
+S02,"I've never seen hail this big, it's golf ball size at least",stow,clear
+O25,"Calm morning with that delicate high streaking across an otherwise blue sky",operate,implied
+S19,"things are getting ripped off structures all over my neighborhood",stow,implied
+O24,"A fine spray is drifting down slowly, totally windless out here",operate,implied
+B04,"There's this darkening happening off to the west, not quite alarming but I'm watching it",stow,borderline
+S15,"Debris is blowing down the street and visibility just dropped to almost nothing",stow,clear
+B03,"I keep hearing something low in the background, possibly thunder but really faint",stow,borderline
+S02,"Hail stones out here are huge, way bigger than normal",stow,clear
+S02,"This hail is massive, denting and cracking things on contact",stow,clear
+S14,"Entire neighborhood is iced over, tree limbs snapping from the weight",stow,clear
+O27,"Sunlight hitting everything hard and direct, sky is totally open.",operate,implied
+S14,"There's a thick glaze of ice forming on every surface outdoors",stow,clear
+S22,"Whatever is hitting my car right now is leaving serious dents, glass is cracking",stow,implied
+S19,"watching things tear loose from roofs and blow down the road",stow,implied
+S17,"loud repetitive pinging from every hard surface in the yard",stow,implied
+S18,"My metal chairs are doing slow slides toward the fence",stow,implied
+B08,"Clouds rolling in and they look kinda threatening but nothing's happening yet",operate,borderline
+S18,"Things I left outside are not where I left them anymore",stow,implied
+S18,"That big wooden bench outside is actually rocking and shifting",stow,implied
+S17,"I can hear individual impacts and see each one leave a new mark on the shed",stow,implied
+S22,"Glass cracking all around me, every surface outside is being struck repeatedly",stow,implied
+S04,"there's a tornado warning active in my zip code",stow,clear
+O29,"Super calm conditions, like sound isn't being scattered at all — everything's crystal clear to the ear",operate,implied
+S04,"just heard the outdoor warning sirens, tornado warning is live",stow,clear
+S22,"My windshield has a huge crack running across it now from the hits",stow,implied
+B03,"there might be thunder off somewhere, not totally sure though",stow,borderline
+B03,"not sure if that was thunder or just a truck on the highway, happened twice now",stow,borderline
+B04,"Clouds rolling in from the west, getting darker by the minute — could be nothing, could be something",stow,borderline
+B08,"There's definitely some dark cloud action going on up there but nothing's falling",operate,borderline
+S22,"My entire car is vibrating from the force of whatever keeps hitting it",stow,implied
+S15,"This is one of those storm systems that stretches from one state to the next, just a massive organized wind event",stow,clear
+S19,"the house two doors down is losing its roof covering piece by piece",stow,implied
+S30,"She's doing that low whine thing and gluing herself to the floor under my desk",stow,implied
+S19,"it's bad — the houses near me are physically coming apart",stow,implied
+S18,"Things are blowing around pretty violently in the backyard",stow,implied
+S17,"I can see circular impact marks forming on the metal table as I watch",stow,implied
+O29,"It's unusually quiet in terms of wind but somehow noisier because everything else carries so well",operate,implied
+O29,"Weird acoustic day, very still, sounds just travel and travel",operate,implied
+O22,"Checked the backyard and it's the calmest I've seen it, totally still surface",operate,implied
+O22,"No disturbance at all outside, surface is perfectly undisturbed",operate,implied
+S14,"Heavy ice coating has formed on all the outdoor structures",stow,clear
+B04,"Something's going on over there to the west, sky's going a bit grayish-dark but hard to say how serious",stow,borderline
+O28,"Leaves are barely moving, nice and sunny.",operate,implied
+O22,"Complete calm out back, the surface reflection is crystal clear",operate,implied
+S17,"the metal gate post has fresh impact marks and I only went inside for five minutes",stow,implied
+S14,"Slick ice layer on everything outside, branches are bending under the weight",stow,clear
+B09,"Kind of on the fence — wind's there but nothing alarming",operate,borderline
+S14,"The trees and roads are all coated in a thick sheet of ice",stow,clear
+S02,"Big chunks of ice crashing down everywhere around me",stow,clear
+O29,"Totally windless afternoon, I keep hearing things from farther away than I normally would",operate,implied
+S30,"She sniffed the air at the doorway, turned around immediately, and hasn't been back since",stow,implied
+O25,"Sunlight is slightly filtered but there's zero wind or activity down here",operate,implied
+O24,"A quiet damp moment outside, nothing blowing, everything settled",operate,implied
+S14,"Freezing rain has been coming down and now everything's encased in ice",stow,clear
+S04,"we just had a tornado warning issued, sirens are going",stow,clear
+S15,"I can hear what sounds like a freight train in the distance and the clouds are moving really fast",stow,clear
+S30,"The pup is planted behind the couch and nothing will get him out",stow,implied
+O29,"The air is just completely dead calm, every little sound travels forever",operate,implied
+S22,"I watched my neighbor's rear windshield just shatter from the impacts",stow,implied
+S14,"The branches are cracking under all this ice weight",stow,clear
+O22,"Not even the smallest ripple out there, completely still",operate,implied
+O28,"Super calm out there today, just warmth and the occasional soft gust.",operate,implied
+S04,"got an amber-style alert for a tornado warning in my zone",stow,clear
+S14,"Freezing precipitation overnight left everything glazed solid",stow,clear
+O28,"Easy weather day — warm, light occasional air movement, nothing more.",operate,implied
+O27,"Full sun, deep blue sky, zero clouds — as clean as it gets.",operate,implied
+S18,"I'm watching my deck furniture slowly migrate toward the yard",stow,implied
+S15,"There's a massive line of storms bearing down on us, stretching as far as I can see in both directions",stow,clear
+S04,"there's an active tornado warning for my county right now",stow,clear
+O25,"Calm winds, blue sky with just a thin layer of high cirrus-looking stuff",operate,implied
+O28,"Warm sunshine, the kind of day where wind chimes are barely making a sound.",operate,implied
+S14,"Roads, rooftops, everything has this heavy glassy ice coating on it",stow,clear
+O28,"Spent an hour in the yard — warm, calm, just a gentle stir occasionally.",operate,implied
+O25,"Light filters through just a touch, those thin streaks don't block much at all",operate,implied
+O27,"Sharp shadows on the ground, strong direct light coming through with nothing blocking it.",operate,implied
+O27,"You could probably spot a hawk circling twenty miles out with this kind of clarity.",operate,implied
+O13,"It's that thick humid haze kind of day, still and quiet",operate,clear
+S17,"noticed fresh dents forming on the aluminum gutter while I was watching",stow,implied
+O27,"Brilliant blue sky and you can see for absolute miles in every direction.",operate,implied
+S17,"the metal shed is getting hammered and I can see fresh dents appearing",stow,implied
+O13,"Air quality feels off, lots of haze and humidity, but weather is mild",operate,clear
+O13,"Sticky and hazy today, weather radar shows nothing worrying",operate,clear
+O13,"Everything looks foggy-ish from the haze but the weather itself is calm",operate,clear
+O22,"So calm out here right now, the surface is completely undisturbed",operate,implied
+S18,"The cushions flew off all the chairs at once",stow,implied
+B08,"It got overcast really fast and the clouds look heavy, though no sign of precipitation",operate,borderline
+S22,"The force of whatever's hitting is enough to fracture auto glass, it's relentless",stow,implied
+S23,"things are getting knocked around pretty good out there",stow,implied
+S23,"it's breezy enough to relocate my outdoor bins without warning",stow,implied
+O27,"No haze, no clouds, no obstruction — just open clear sky as far as you can see.",operate,implied
+O24,"There's a low steady drizzle but honestly it's not windy at all",operate,implied
+S22,"My windshield just cracked clean across from whatever is hitting it",stow,implied
+O13,"Hazy out with heavy air, not a cloud or storm in sight though",operate,clear
+S17,"something is falling that's leaving hard indentations on everything metal out back",stow,implied
+O29,"Dead air today, zero movement, and every sound seems amplified somehow",operate,implied
+S15,"The barometric pressure dropped crazy fast and now the wind is absolutely howling",stow,clear
+O22,"I can see a perfect reflection in the pool, zero disturbance",operate,implied
+S17,"the tin awning sounds like it's being punched repeatedly from above",stow,implied
+S02,"Really big hailstones coming down, denting my car already",stow,clear
+S23,"nothing light is staying where I left it outside",stow,implied
+O24,"Light mist in the air, everything looks calm and still outside",operate,implied
+S15,"Everything loose outside is airborne right now, this wind is genuinely scary",stow,clear
+S19,"the wind just pulled something big off my neighbor's house",stow,implied
+S19,"there's roofing debris spinning around outside my window",stow,implied
+S23,"bins and containers are drifting around out there",stow,implied
+O25,"Upper sky has some faint brushstroke clouds but it's still and pleasant down here",operate,implied
+S17,"the utility box outside has fresh dings across the top surface",stow,implied
+S18,"My folding chairs have been knocked flat",stow,implied
+O29,"The whole neighborhood sounds like it's right outside my window, nothing moving the air at all",operate,implied
+S18,"Chairs are skidding across the patio on their own",stow,implied
+O29,"The whole area sounds amplified today, not a hint of breeze to dampen anything",operate,implied
+O27,"Looking out and everything is vivid and close-looking even at a distance.",operate,implied
+S17,"the corrugated roof is taking a serious beating right now",stow,implied
+O24,"Surfaces are getting damp but nothing's blowing around",operate,implied
+S30,"Dog's acting like the backyard is the scariest place on earth right now",stow,implied
+B04,"Not sure if I'm imagining it but the western part of the sky looks a lot gloomier than it did earlier",stow,borderline
+B08,"The sky's been getting pretty gray but so far it's dry out here",operate,borderline
+S15,"Sky to the west looks like the apocalypse, giant wall of dark clouds moving this direction",stow,clear
+B03,"heard a soft boom a couple minutes ago, could be a storm that's pretty far off still",stow,borderline
+O25,"The kind of day where you almost don't notice the clouds because they're so faint and high",operate,implied
+O25,"Sky's mostly open with a subtle haze smeared across the top portion",operate,implied
+S22,"Windows on my vehicle are starting to give way from the repeated hits",stow,implied
+S23,"the air outside is forceful enough to move things I didn't expect",stow,implied
+S23,"my big plastic containers just took off across the driveway",stow,implied
+O13,"It's muggy out but nothing's moving, pretty still overall",operate,clear
+O25,"The upper sky has that classic streaky look but ground level feels great",operate,implied
+B09,"Wind's definitely present, just not sure if it's a problem yet",operate,borderline
+O27,"The air quality must be amazing because I can see way further than usual.",operate,implied
+S23,"anything not secured is getting pushed all over the place",stow,implied
+S30,"He's been hiding in the bathroom for over an hour and won't come when called",stow,implied
+S15,"Emergency alerts just blew up my phone about a dangerous wind-driven storm moving through the region",stow,clear
+O13,"Super humid right now, a little hazy but totally calm",operate,clear
+O25,"Peaceful outside, only disturbance is some faint white smears far above",operate,implied
+S22,"My car roof is taking a serious beating from above, I can hear it from inside",stow,implied
+O25,"Ground level is totally settled, sky shows those thin wispy lines way up",operate,implied
+O29,"I can hear the birds on the far side of the block like they're right here, not a stir of wind",operate,implied
+S02,"Golf ball sized ice is pounding my property right now",stow,clear
+O22,"Total stillness outside right now, that glassy look on the water",operate,implied
+O24,"Some moisture in the air right now, leaves aren't even trembling",operate,implied
+S18,"Just saw a chair flip completely over with nobody near it",stow,implied
+S23,"can see stuff getting pushed along the pavement from my window",stow,implied
+S18,"I can hear things outside being thrown around",stow,implied
+S04,"tornado warning in my area, alerts going off everywhere",stow,clear
+S22,"My passenger side window just gave out from the repeated hits",stow,implied
+B03,"I keep thinking I hear something rumbling but it's hard to tell if it's actually thunder",stow,borderline
+O28,"Nothing unsettled about today's weather, just pleasant and warm.",operate,implied
+S19,"the houses around me are sustaining real damage as I watch",stow,implied
+B04,"The western sky looks noticeably dimmer than it did 20 minutes ago, maybe a storm coming?",stow,borderline
+S15,"This thing showed up on radar as a solid red and purple band stretching hundreds of miles",stow,clear
+S18,"Everything lightweight out there is getting pushed around hard",stow,implied
+O29,"No wind at all, the air is just sitting there, and every neighborhood noise carries perfectly",operate,implied
+S19,"I can see it happening to multiple houses around here — stuff just ripping away",stow,implied
+S02,"Seriously large hail hitting right now, golf ball sized chunks",stow,clear
+S23,"heavy things out front aren't staying in place",stow,implied
+S02,"Giant ice chunks are falling, this is intense",stow,clear
+S18,"My outdoor rug is bunched up against the wall now",stow,implied
+O29,"The stillness is something else today, picked up a distant train horn like it was nearby",operate,implied
+S22,"My car's taking impact after impact, rear window just cracked",stow,implied
+S19,"material from the surrounding rooftops is scattered across every yard",stow,implied
+S23,"wind is working overtime — heavy stuff is on the move",stow,implied
+S19,"bits and pieces from surrounding homes are pelting my yard",stow,implied
+B03,"heard what sounded like a low rumble a minute ago, could be thunder in the distance",stow,borderline
+B08,"The sky has that 'something might happen' look but I'm not convinced it will",operate,borderline
+O13,"Just a typical humid summer haze, no wind, no drama",operate,clear
+O29,"I can hear someone mowing on the next block like they're right next to me",operate,implied
+S19,"flying construction material everywhere — it's coming off the houses",stow,implied
+S02,"Huge chunks of ice falling from the sky right now",stow,clear
+S22,"My side mirrors are cracking and the roof sounds like it's being struck repeatedly with hammers",stow,implied
+S18,"The side table and chairs are all knocked over out there",stow,implied
+S14,"Ice is building up on every surface I can see",stow,clear
+O25,"Just some faint high cloud wisps, totally calm and quiet out here",operate,implied
+S19,"violent conditions — parts of houses are just coming off",stow,implied
+S15,"Whole region is under some kind of severe wind event, not a tornado but feels almost as bad",stow,clear
+S18,"My adirondack chairs are actually moving, that's a first",stow,implied
+S30,"My dog is flat on the floor, ears back, not interested in going anywhere near outside",stow,implied
+B08,"It looks a little threatening but I might be overthinking it, still dry out",operate,borderline
+B08,"Pretty dark overhead now but it could go either way at this point",operate,borderline
+O22,"Outside is unnervingly still, even the water isn't moving",operate,implied
+B09,"Not perfectly still out there, maybe a 6 or 7 on my personal worry scale",operate,borderline
+O13,"Just really muggy with that milky haze, wind is basically zero",operate,clear
+O24,"Things are getting a little wet but it's perfectly still otherwise",operate,implied
+O13,"Calm and muggy this afternoon, hazy but otherwise uneventful",operate,clear
+O24,"Some spray in the vicinity, but conditions feel really stable",operate,implied
+S30,"She keeps pacing the hallway and then retreating to the bedroom to hide",stow,implied
+S23,"can't keep the patio furniture from sliding around",stow,implied
+O28,"Not a cloud to speak of and the air is mostly quiet.",operate,implied
+S22,"Something's absolutely hammering my car right now, dents appearing on the hood as I watch",stow,implied
+S23,"my storage containers outside are shifting around on their own",stow,implied
+S19,"pieces of roofing material flying through the air across the street",stow,implied
+O29,"It's one of those motionless days where far-off sounds land like they're happening next to you",operate,implied
+S18,"My chair just slid halfway across the deck by itself",stow,implied
+S19,"chunks of stuff coming off nearby houses landing in the road",stow,implied
+S18,"My outdoor plant stands just toppled over in sequence",stow,implied
+S14,"Can hear the ice cracking on branches outside my window",stow,clear
+S30,"Usually drags me outside but today she sat down hard and refused to budge",stow,implied
+O27,"The kind of visibility where you can spot things on the horizon you normally can't.",operate,implied
+S30,"He keeps doing this low whimper and tucking his tail whenever I head toward the door",stow,implied
+S23,"my neighbor's recycling bin just tipped over by itself",stow,implied
+S30,"Dog's been hiding in the closet for the past twenty minutes",stow,implied
+O27,"Crystal clear skies, you can make out details on hills that are usually hazy.",operate,implied
+S18,"I can't even leave stuff on the table right now, it gets pushed off",stow,implied
+O24,"There's a gentle wetness settling on things but the air isn't moving at all",operate,implied
+S15,"Wind just knocked over my patio furniture and it came out of nowhere",stow,clear
+O27,"Cloudless and clear, the kind of day where the sky almost looks too blue.",operate,implied
+S19,"the force out there is strong enough to rip apart the structures nearby",stow,implied
+O22,"Everything out here is just completely still, almost eerie",operate,implied
+O28,"Warm air, clear overhead, barely any movement around the yard.",operate,implied
+O13,"The sky looks washed out and hazy, air is thick with humidity",operate,clear
+B09,"It's breezy out here, not sure if I should be worried",operate,borderline
+S30,"She's pressed herself into the smallest space she can find and just keeps shaking",stow,implied
+O29,"You know that calm where you can practically eavesdrop on people across the street? That's today",operate,implied
+O28,"Sky is clear, feels pleasant, maybe a faint rustle in the bushes once in a while.",operate,implied
+S02,"Golf ball hail is coming down and it's destroying stuff",stow,clear
+S15,"Saw a flash and now the entire neighborhood is getting hammered with violent gusts and rain",stow,clear
+S22,"Cars around me have shattered windows, the impacts just don't stop",stow,implied
+S19,"I've seen at least three houses lose material in the last few minutes",stow,implied
+O13,"Low visibility from the haze and thick humid conditions, otherwise fine",operate,clear
+O24,"Things outside are slowly getting wet, very peaceful and calm conditions",operate,implied
+O24,"Some light watering happening nearby, calm and undisturbed outside",operate,implied
+S23,"everything loose outside is moving",stow,implied
+O22,"Conditions are dead calm, surface looks completely undisturbed",operate,implied
+S22,"There's a continuous barrage coming down, my car windows didn't stand a chance",stow,implied
+S15,"I've never seen the sky move this fast, the clouds are just churning and racing overhead",stow,clear
+S30,"My dog won't budge from under the bed and keeps trembling",stow,implied
+S30,"He sat down hard on the patio and pulled the leash back toward the house",stow,implied
+S14,"Went outside and nearly wiped out — ice on absolutely everything",stow,clear
+B08,"Getting a bit ominous up above — waiting to see if it turns into anything",operate,borderline
+O22,"Water surface is absolutely flat, conditions are totally calm right now",operate,implied
+S19,"standing debris is raining down from the roofs on my block",stow,implied
+O24,"Things getting lightly wet out there, total calm in the air",operate,implied
+O29,"The lack of any breeze is making everything sound oddly close and crisp",operate,implied
+O27,"The horizon is razor sharp today, zero atmospheric interference.",operate,implied
+S14,"Walking outside is impossible right now, everything is a solid sheet of ice",stow,clear
+O13,"Air feels thick today, visibility's not great but the weather is calm",operate,clear
+S19,"pieces I don't even recognize are landing in my driveway from nearby roofs",stow,implied
+O22,"The pool looks like a mirror right now, zero movement",operate,implied
+S15,"Outside sounds like a wind tunnel right now and the rain is coming in almost horizontal",stow,clear
+S23,"the gusts are sending things rolling across the pavement",stow,implied
+S30,"She grabbed a toy and took it under the bed with her — clearly not going anywhere",stow,implied
+S30,"Dog's pupils are huge and he keeps looking around nervously before retreating deeper inside",stow,implied
+S17,"the steel BBQ cover looks like it went a few rounds with something",stow,implied
+S02,"Massive hail hitting my roof, super loud banging",stow,clear
+S23,"whatever isn't tied down is starting to move",stow,implied
+O25,"Barely any clouds to speak of, just some faint smearing across the upper sky",operate,implied
+S22,"Multiple windows on my car are fracturing, constant heavy strikes from above",stow,implied
+O24,"Ground is damp, sky is calm, not much else happening",operate,implied
+O25,"Thin feathery stuff way up in the sky, totally undisturbed down at ground level",operate,implied
+S04,"official tornado warning for this region just came through",stow,clear
+B08,"Not sure what to make of this — the sky looks moody but there's no rain or anything",operate,borderline
+S02,"The hail out here is crazy big, causing real damage",stow,clear
+S23,"items I left outside are creeping across the yard",stow,implied
+O22,"Total dead calm, not a ripple anywhere in sight",operate,implied
+S15,"We're in the middle of a massive multi-state wind and storm event right now",stow,clear
+O24,"The ground is getting wet in patches, super calm day though",operate,implied
+O27,"Can see individual trees on ridgelines that are miles away.",operate,implied
+O24,"Just a touch of wetness outside, air is completely still right now",operate,implied
+O29,"Very still conditions, that kind of day where a distant door slam sounds close",operate,implied
+S17,"I noticed the metal deck railing has fresh round dents all along it",stow,implied
+S02,"Gigantic hailstones falling, I've never seen anything like this before",stow,clear
+O29,"I can hear someone's music playing down the block like they're in my yard, zero wind out",operate,implied
+S30,"Dog darted back inside and has been under the bed ever since I opened the door",stow,implied
+S04,"sirens are blaring outside, tornado warning issued",stow,clear
+S14,"Ice storm rolled through and left a thick glaze on anything exposed",stow,clear
+S30,"My dog went rigid at the door and backed himself right into the corner of the entryway",stow,implied
+B04,"Something's building over there — the clouds are piling up and getting darker on the western side",stow,borderline
+S22,"Loud banging on every surface outside, my car is getting destroyed",stow,implied
+B04,"The light outside has gotten noticeably weird, that part of the sky to the west looks threatening-ish",stow,borderline
+O13,"Visibility's a bit low with all the haze, really sticky out",operate,clear
+O25,"Calm and clear-ish, just a light milky wash near the top of the sky",operate,implied
+O27,"Not a single cloud anywhere I look and the sky is this deep pure blue.",operate,implied
+S19,"severe damage to the houses near me happening in real time",stow,implied
+S30,"He ran back in immediately and wedged himself between the wall and the dryer",stow,implied
+S02,"Huge hailstones just started falling, very aggressive storm",stow,clear
+S30,"He keeps pacing then running back inside every time I open the door",stow,implied
+B03,"I think I caught a faint thunderclap just now but the sky still looks okay from here",stow,borderline
+S30,"He did his usual eager routine until the door opened, then just froze and backed up",stow,implied
+S14,"It looks like someone sprayed everything with a giant ice maker",stow,clear
+O25,"You'd barely notice the clouds, they're so thin and so far up",operate,implied
+S19,"my whole street has debris flying off the buildings",stow,implied
+S15,"Power lines are swinging violently outside and the gusts just shattered my neighbor's window",stow,clear
+S15,"The trees in my yard are bent sideways and this came on so fast",stow,clear
+O28,"It's that comfortable kind of weather where nothing feels threatening.",operate,implied
+S23,"it's moving things I didn't think wind could move",stow,implied
+S30,"Usually she bolts for the door at leash time but today she just backed away",stow,implied
+S17,"fresh little divots just keep appearing on every metal surface outside",stow,implied
+B04,"I keep looking out the window — the light's definitely fading on that side but I can't tell yet how bad",stow,borderline
+O13,"Feels like the humidity is through the roof, sky's real hazy",operate,clear
+O24,"Damp surfaces all around but zero wind interference anywhere",operate,implied
+O27,"Nothing between me and the horizon, completely unrestricted view in all directions.",operate,implied
+S02,"Enormous hail just started, it's loud and damaging things",stow,clear
+S02,"Enormous hailstones just started dropping out of nowhere",stow,clear
+O24,"Wet surroundings but calm enough that nothing is moving around",operate,implied
+S19,"debris from rooftops is airborne in my neighborhood",stow,implied
+S15,"Entire weather service is going nuts with alerts right now, some kind of major storm system rolling through",stow,clear
+O29,"Not a breath of wind out here, sounds are carrying unusually far",operate,implied
+O25,"Tranquil outside, the high stuff overhead is barely noticeable",operate,implied
+O27,"The entire sky dome is open and clean, strong direct sunlight all the way through.",operate,implied
+S22,"My car windows are cracking, the noise is overwhelming, impacts everywhere",stow,implied
+S17,"my neighbor's car just got a bunch of new dents in like two minutes",stow,implied
+S18,"My outdoor furniture is rearranging itself apparently",stow,implied
+O22,"The backyard is so calm the water hasn't shifted in ages",operate,implied
+S23,"it's so gusty that containers are drifting down the road",stow,implied
+O13,"Really hazy and sweaty outside today but calm as can be",operate,clear
+O22,"Not a breath of wind, the water looks frozen in place",operate,implied
+S23,"the wind is really throwing its weight around right now",stow,implied
+S19,"my neighbor's roof is getting absolutely destroyed right now",stow,implied
+S04,"just got an emergency alert — tornado warning in effect",stow,clear
+O13,"It's that soupy humid kind of morning with a milky haze everywhere",operate,clear
+S19,"stuff is tearing off the houses around me and flying everywhere",stow,implied
+O24,"A fine mist settling on everything out here, perfectly undisturbed",operate,implied
+O22,"It's eerily quiet out here, nothing moving at all",operate,implied
+O24,"Getting a bit of light spray out there, nothing stirring at all",operate,implied
+S19,"every house on my block seems to be shedding pieces",stow,implied
+O28,"Mild out today, the kind of day where you leave a window open.",operate,implied
+B08,"Clouds are building and darkening but I haven't seen any activity",operate,borderline
+B03,"something sounds like it might be thundering way out there, hard to tell from inside",stow,borderline
+O25,"Gorgeous calm morning, only a slight milkiness way up in the sky",operate,implied
+O27,"Everything looks so crisp and defined outside, like someone turned up the contrast on the world.",operate,implied
+O24,"Moisture landing softly nearby, absolutely no wind to speak of",operate,implied
+S17,"the outdoor AC unit housing is getting absolutely battered",stow,implied
+O25,"The sky has that thin, hazy look to it but everything's calm down here",operate,implied
+S18,"The patio umbrella is horizontal and it was closed",stow,implied
+S04,"the radio cut in with a tornado warning for this county",stow,clear
+O25,"There's a faint veil of something high up but honestly it barely dims the sun",operate,implied
+O22,"Dead calm out here, you could eat off the water it's so still",operate,implied
+S17,"whatever is falling out there is leaving permanent damage on every metal surface",stow,implied
+O28,"A few light puffs of breeze here and there but mostly still.",operate,implied
+O29,"I can literally hear cars turning onto a street two blocks over, it's so still",operate,implied
+O25,"Quiet and still, a few pale streaks drifting way overhead but that's it",operate,implied
+S22,"It sounds like the whole neighborhood is being battered, my car is totaled basically",stow,implied
+O29,"Complete calm out here — I can hear a lawnmower that has to be at least three houses away",operate,implied
+O22,"Stepped outside and there's absolutely no movement anywhere, super still",operate,implied
+O29,"Not even the leaves are moving and I can hear kids playing from pretty far off",operate,implied
+O22,"I could balance a coin on the water it's that still right now",operate,implied
+S23,"I'm watching heavy stuff slide around in the street",stow,implied
+S23,"the force outside is enough to push things I wouldn't expect",stow,implied
+S30,"He's pressing himself against my legs and resisting every step toward the yard",stow,implied
+S23,"the wind is strong enough to push heavy things around the driveway",stow,implied
+O22,"The whole yard is just completely still right now, glassy water",operate,implied
+O22,"Quietest it's been all day out here, nothing moving at all",operate,implied
+S18,"The deck chairs keep scraping and sliding on their own",stow,implied
+S22,"Everything metal outside is getting pummeled, my car looks totally wrecked already",stow,implied
+B09,"It's not calm out but it's not wild either — hard to say",operate,borderline
+O22,"Nothing stirring outside, that water is just sitting there flat as can be",operate,implied
+S04,"got woken up by a tornado warning alert on my phone",stow,clear
+S02,"Golf ball sized hail just started hammering everything outside",stow,clear
+B09,"Light gusts here and there, keeping an eye on it",operate,borderline
+O28,"Nothing crazy out there, just a nice warm day with a little air movement now and then.",operate,implied
+O27,"Atmosphere must be bone dry — visibility is exceptional out here.",operate,implied
+S30,"She's been unusually clingy all morning and refuses to go past the threshold",stow,implied
+O13,"Not much to see through all this haze, pretty humid though no storms",operate,clear
+B03,"might be thunder way out in the distance, hard to say for certain",stow,borderline
+S04,"my whole neighborhood got a tornado warning alert",stow,clear
+B04,"There's a shadow spreading across the western sky, darker than regular overcast, can't quite tell yet",stow,borderline
+S22,"I can literally see my hood getting dented over and over from outside impacts",stow,implied
+O27,"Hard-edged shadows and brilliant light, not a thing up there to interfere.",operate,implied
+O28,"Sitting outside and it's comfortable — nothing dramatic going on weather-wise.",operate,implied
+O25,"Sun's shining through nicely, only a thin transparent layer way up",operate,implied
+S17,"chunks of something are coming down hard enough to deform metal on impact",stow,implied
+O28,"Mostly still out there today with a pleasant warmth to it.",operate,implied
+O27,"No haze at all today — distant landmarks are standing out like they're right next to me.",operate,implied
+B03,"something is grumbling out there on the horizon, maybe a storm rolling in?",stow,borderline
+S22,"I'm watching my windshield develop cracks in real time from the impacts",stow,implied
+O25,"The upper atmosphere looks a bit streaky but the lower sky is wide open",operate,implied
+O25,"Pretty peaceful day overall, tiny wisps miles above but nothing down low",operate,implied
+B04,"The sky over there is between 'cloudy' and 'storm coming' honestly, it's that in-between kind of dark",stow,borderline
+S18,"Just heard a big crash outside, my lounger went over",stow,implied
+B08,"It's overcast and getting darker — hard to say if something's coming or not",operate,borderline
+B08,"Honestly it's hard to tell — dark clouds overhead but still totally dry",operate,borderline
+O25,"Pretty much a nice day, just the faintest bit of high thin cover",operate,implied
+S22,"Outside looks like a war zone, every vehicle on the street is getting battered",stow,implied
+O28,"Outdoor temp is nice, air is moving just enough to notice occasionally.",operate,implied
+S14,"The fence posts, the car, the ground — all covered in a solid ice coating",stow,clear
+O24,"Light water hitting the ground but the air couldn't be more still",operate,implied
+S02,"The hail out here is enormous, like actual golf balls",stow,clear
+S22,"The sound outside is deafening, like rocks raining down on every hard surface",stow,implied
+S04,"local authorities issued a tornado warning a few minutes ago",stow,clear
+S30,"The pup won't even look at the back door, just keeps tucking himself tighter into the corner",stow,implied
+O28,"Warm but not hot, breezy only in the loosest sense of the word.",operate,implied
+O24,"There's a soft drizzle-like feeling outside with zero breeze",operate,implied
+S04,"tornado warning active in my area right now",stow,clear
+B09,"Wind's picking up a little but nothing crazy yet",operate,borderline
+O28,"Sun feels strong but it's not oppressive, light occasional breeze.",operate,implied
+S14,"The whole yard is one big skating rink at this point",stow,clear
+O28,"Light jacket weather without the jacket — perfectly still for the most part.",operate,implied
+S22,"The bombardment outside is cracking windows and leaving deep dents in everything metal",stow,implied
+S23,"things keep getting knocked over out front",stow,implied
+B08,"Skies are turning that weird dark gray but I haven't felt a drop",operate,borderline
+S14,"Power lines are drooping with ice buildup and the roads are pure glass",stow,clear
+O28,"Gentle day out there, feels like late spring — occasional soft breeze.",operate,implied
+B08,"Getting darker out there but could just be cloud cover, kinda on the fence",operate,borderline
+O25,"Sky looks mostly clear with just some thin ghostly stuff way up high",operate,implied
+S17,"whatever this is coming down, it's strong enough to dent sheet metal on contact",stow,implied
+O29,"Everything sounds weirdly close today, like I can hear the neighbors talking two houses down",operate,implied
+S18,"Potted plants getting knocked around on the back porch",stow,implied
+O28,"Checked outside — warm, calm, maybe a little drift in the leaves every few minutes.",operate,implied
+S30,"She's curled up under the stairs and just whimpers when I try to coax her",stow,implied
+B03,"conditions look mostly okay but there's an occasional distant rumble that has me second-guessing things",stow,borderline
+O27,"Sky is completely open and blue from edge to edge.",operate,implied
+S17,"constant hard impacts making marks on every exposed metal thing I own",stow,implied
+B03,"is that thunder? I heard something but it was pretty quiet and far off",stow,borderline
+B03,"there's an occasional low sound like maybe thunder but it's too far away to know for sure",stow,borderline
+S04,"tornado warning showing on every device in the house",stow,clear
+B03,"sky looks fine overhead but I swear I just heard a faint boom somewhere far away",stow,borderline
+S30,"She did a U-turn the second I cracked the back door open",stow,implied
+O29,"Totally glassy conditions air-wise, even subtle sounds from a distance are coming in clear",operate,implied
+S17,"whatever is falling is hard enough to leave permanent marks in sheet metal",stow,implied
+O27,"Visibility has to be at maximum today — everything is unnaturally clear.",operate,implied
+O27,"Nothing obscuring the view at all, totally unobstructed sight lines.",operate,implied
+O22,"That perfectly glassy look on the water, not a thing moving",operate,implied
+O27,"Sun blazing through totally clear air, not a cloud in any direction.",operate,implied
+S14,"The deck and railings have about an inch of ice caked on them",stow,clear
+S02,"Ice balls the size of golf balls are crashing down",stow,clear
+B09,"Leaves rustling pretty actively but no branches going crazy",operate,borderline
+S04,"just saw the tornado warning flash across the TV",stow,clear
+O13,"Bit of a hazy glare out there and the air feels heavy, no weather though",operate,clear
+S22,"There are impact marks showing up all over my vehicle from whatever is coming down",stow,implied
+O27,"Distant buildings and terrain features are standing out with no atmospheric blur at all.",operate,implied
+O29,"The stillness is kind of strange — picked up a conversation from across the street no problem",operate,implied
+S15,"The storm rolled in like a wall, didn't even see it coming until branches started flying",stow,clear
+S18,"Something out back just crashed over, nothing I did",stow,implied
+B09,"Can definitely feel some breeze, not sure where this is going",operate,borderline
+S23,"outdoor stuff won't stay put today",stow,implied
+O28,"Pleasantly warm, barely any breeze to speak of.",operate,implied
+O22,"Checked outside and the surface is perfectly flat, not a single wave",operate,implied
+S14,"Substantial ice buildup on all outdoor surfaces, still coming down too",stow,clear
+S18,"Watched my umbrella table tip over from inside the window",stow,implied
+O27,"The air feels impossibly clear today, like I could reach out and touch the mountains from here.",operate,implied
+S15,"The leading edge of this thing hit like a wall, instant violent gusts and the sky turned dark as night",stow,clear
+S17,"the downspouts are getting dinged up fast out here",stow,implied
+O24,"Noticing some misting going on, no wind whatsoever right now",operate,implied
+S15,"The whole sky just turned this sickly greenish-yellow color and the wind went from zero to insane in about two minutes",stow,clear
+B03,"there's a faint grumbling sound coming from somewhere on the horizon",stow,borderline
+S19,"wind is stripping material right off the rooftops near me",stow,implied
+O29,"Air's not moving at all, every sound in the neighborhood lands loud and clear",operate,implied
+B09,"Getting a bit gusty but honestly seems fine still",operate,borderline
+S18,"There's a steady banging from outside, it's the furniture moving",stow,implied
+S23,"outdoor containers near the curb are going for a ride",stow,implied
+S17,"little craters keep appearing on the porch railing out of nowhere",stow,implied
+O29,"Really still out, heard someone's screen door from way further than I should have",operate,implied
+O24,"Leaves are wet but totally still, barely a whisper of wind",operate,implied
+O28,"It's that kind of day where you almost don't notice the wind at all.",operate,implied
+S14,"Ice accumulation on every surface, visibility is terrible too",stow,clear
+B09,"The trees are swaying a bit, nothing that's freaking me out",operate,borderline
+S15,"My weather app says there's an extremely dangerous storm corridor cutting right through our county",stow,clear
+S18,"Stuff is sliding off my porch table by itself",stow,implied
+S23,"i watched a bin roll halfway down the block on its own",stow,implied
+B09,"There's some wind but I don't think it's a big deal yet",operate,borderline
+S17,"walked outside and my truck already has new dings in it",stow,implied
+O22,"Not a ripple on the water outside, totally glassy surface",operate,implied
+O28,"Conditions feel really settled — quiet and comfortable.",operate,implied
+S04,"weather service issued a tornado warning for us",stow,clear
+B03,"caught what might have been a rumble a moment ago but it's still sunny here",stow,borderline
+S14,"My car is completely encased, I can barely get the door open",stow,clear
+S22,"Impact after impact on every vehicle I can see, windows cracking all down the street",stow,implied
+O29,"Sounds are traveling really well right now — must be completely calm",operate,implied
+B08,"Everything went gray and kinda ominous but it's still dry, just not sure",operate,borderline
+O22,"Water surface looks completely undisturbed, like glass",operate,implied
+S22,"Everything outside is getting destroyed, my car roof is visibly dented all over",stow,implied
+S22,"I've never heard anything this loud, my car glass is spiderwebbing from the hits",stow,implied
+S30,"The dog dragged himself to the furthest corner of the house and won't move",stow,implied
+O25,"Visibility is fine, just a bit of milky haze up in the upper atmosphere",operate,implied
+S17,"the aluminum window frames are taking hits and showing it",stow,implied
+S04,"tornado warning just went off on my phone",stow,clear
+S30,"My dog has gone completely into shutdown mode — totally uninterested in his normal outside routine",stow,implied
+O24,"A gentle shower of sorts, but honestly the air is dead calm",operate,implied
+S02,"The hail is massive right now, like holding a golf ball",stow,clear
+B08,"Looking outside and the clouds are definitely darker than an hour ago, though it seems okay still",operate,borderline
+S14,"Freezing rain is still falling and the ice is getting thicker by the minute",stow,clear
+O27,"Completely open skies, strong clean sunlight coming straight down.",operate,implied
+B04,"Sky's going kind of murky to the west. Not full storm dark yet but trending that way",stow,borderline
+S17,"I'm hearing this weird repeated tapping all over my car hood",stow,implied
+O24,"Some outdoor spray happening, though there's not a breath of wind",operate,implied
+O25,"Mild day, some high altitude haze but ground conditions are totally peaceful",operate,implied
+S18,"The bistro set just went flying and I'm watching from inside",stow,implied
+B09,"Breezy enough to notice but I haven't made up my mind about it",operate,borderline
+O25,"Light haze way up but nothing happening at surface level",operate,implied
+B08,"Skies are going from gray to darker gray... could just be passing through?",operate,borderline
+S02,"The sky is literally throwing golf ball sized ice at us",stow,clear
+O22,"Everything out back is motionless, looks like a photograph",operate,implied
+O13,"It's gross and muggy but there's no wind or anything going on",operate,clear
+B03,"possibly heard thunder a few minutes back, wasn't loud enough to be totally confident",stow,borderline
+O27,"Pure blue sky above, distant hills look sharp and close.",operate,implied
+O28,"The sun's been out all morning and there's barely any movement in the trees.",operate,implied
+S19,"whatever's holding the coverings on my neighbors' houses is failing",stow,implied
+O29,"No air movement whatsoever, sounds seem to bounce around without anything to break them up",operate,implied
+B08,"The clouds have that bruised look but I haven't seen or felt anything yet",operate,borderline
+B09,"A little more wind than usual today, watching to see if it gets worse",operate,borderline
+S04,"NWS just dropped a tornado warning for this area",stow,clear
+S17,"I can literally watch craters form on my car while standing in the doorway",stow,implied
+S02,"Giant ice falling from the sky, making huge dents everywhere",stow,clear
+B09,"Flags are moving out there, mild though",operate,borderline
+O22,"Outside and everything is absolutely motionless, not even a leaf moving",operate,implied
+B04,"Light's fading in a directional way — definitely coming from the west but I'm not 100% sure it's a threat",stow,borderline
+B08,"Heavy-looking clouds moved in but nothing's come down yet, fingers crossed",operate,borderline
+O27,"Incredible sight lines today, can see mountains that are usually lost in haze.",operate,implied
+S04,"we're under a tornado warning as of a few minutes ago",stow,clear
+O24,"Light dampening outdoors, the air feels totally quiet and settled",operate,implied
+S30,"My usually fearless lab refuses to step a paw outside",stow,implied
+O29,"I stepped outside and noticed how quiet the wind is, but how loud everything else seems",operate,implied
+O25,"Some light streaks way up high but no wind at ground level",operate,implied
+B09,"A little windier than I'd like but probably okay?",operate,borderline
+O24,"Bit of outdoor moisture going on, pretty tranquil out here honestly",operate,implied
+O27,"The sky looks scrubbed clean today, perfect clarity all around.",operate,implied
+B04,"The sky to the west is getting pretty dark, not sure if it's just cloud cover or something more",stow,borderline
+S22,"My car looks like it went through a crusher, glass cracked, hood completely dented",stow,implied
+O24,"Mild moisture in the environment right now, conditions are otherwise steady",operate,implied
+B04,"Noticed the light changing outside — there's a definite dark patch building up on the western horizon",stow,borderline
+S23,"stuff keeps blowing away even though it's not that light",stow,implied
+S04,"the county just went under a tornado warning",stow,clear
+O28,"Mild and quiet outside, with a faint occasional stir of air.",operate,implied
+O29,"No wind, no breeze, and somehow I can hear everything going on several houses down without trying",operate,implied
+S02,"Big as golf balls, the hail is absolutely pounding everything",stow,clear
+O28,"Pretty calm day, just a little stir in the air occasionally.",operate,implied
+S30,"She jumped onto the couch, buried herself in the cushions, and won't get down",stow,implied
+S02,"The hail just started and it's enormous, really scary",stow,clear
+S17,"my grill cover has like a dozen new dents that weren't there an hour ago",stow,implied
+S19,"I can see roofing material scattered all over the street",stow,implied
+S02,"Ice balls big as golf balls are hammering down outside",stow,clear
+S23,"walked outside and noticed everything had shifted from where I left it",stow,implied
+S04,"my phone is screaming tornado warning at me",stow,clear
+S19,"it looks like a demolition crew is attacking the buildings near me",stow,implied
+S15,"Wind is screaming and I can hear things hitting the side of my house",stow,clear
+O22,"Perfect stillness outside, you can see a flawless reflection in the water",operate,implied
+S14,"Freezing rain has encased everything outside in a solid icy shell",stow,clear
+S04,"tornado warning is in effect where I am",stow,clear
+S17,"my metal mailbox is getting pockmarked right in front of my eyes",stow,implied
+B09,"It's breezy but like... probably fine? I think?",operate,borderline
+O28,"Outside right now and it feels great, maybe a hint of movement in the air every so often.",operate,implied
+O22,"The water hasn't rippled at all, picture perfect calm out here",operate,implied
+S17,"I stepped out and heard loud pinging all across my metal fence",stow,implied
+B04,"Could just be passing clouds but the western sky is darkening in a way that's making me hesitant",stow,borderline
+S30,"My dog has been in full hide mode since I got up — won't touch his food either",stow,implied
+S02,"This is some of the biggest hail I have ever seen",stow,clear
+B04,"Looking outside and the western sky is a fair bit darker than normal, might be nothing but might not be",stow,borderline
+B09,"A bit gusty but my gut says it's still within normal range",operate,borderline
+O24,"Slight wetness on everything, the trees are perfectly still",operate,implied
+O27,"Visibility stretches out forever in every direction right now.",operate,implied
+S18,"There's stuff toppling and scraping on the deck right now",stow,implied
+S19,"just watched something rip off the house next door",stow,implied
+S23,"the conditions outside are aggressive enough to topple things",stow,implied
+O28,"Warm and still out here, occasional whisper of a breeze.",operate,implied
+O25,"Almost perfectly clear day with just a faint gauzy layer high overhead",operate,implied
+O13,"Heavy humid air, hazy conditions, but no real weather activity",operate,clear
+S19,"I'm seeing structural damage to multiple homes on my block right now",stow,implied
+O29,"It's so still out here I can hear a dog barking from way down the street",operate,implied
+S18,"Heard a series of crashes from the patio, everything's been pushed around",stow,implied
+S04,"emergency management just pushed out a tornado warning",stow,clear
+O29,"Complete stillness, neighborhood sounds carrying like there's nothing in the way",operate,implied
+S04,"tornado warning alert blew up my notifications just now",stow,clear
+S04,"just checked the weather service and there's a tornado warning here",stow,clear
+S15,"Conditions outside deteriorated extremely fast, went from calm to chaos in minutes",stow,clear
+O24,"Low level spray in the area, but it's a really still afternoon",operate,implied
+B03,"distant rumbling every so often, sky near me is still clear but I'm not sure what to make of it",stow,borderline
+O13,"Thick summer air, hazy horizon, but completely calm conditions",operate,clear
+B09,"Wind's been picking up in the last hour, still feels manageable",operate,borderline
+S23,"my stuff outside keeps shifting and tipping",stow,implied
+O13,"The air has that heavy summer feel to it, hazy but quiet",operate,clear
+S22,"Something's striking so hard outside that it's leaving visible craters in my hood",stow,implied
+S23,"even bulky things are getting pushed around by the gusts",stow,implied
+O28,"Thermometer's reading comfortable and the flag is just barely fluttering.",operate,implied
+S17,"the outdoor furniture cushions are getting pelted with something hard",stow,implied
+S15,"Got woken up by the sound of wind I've never heard before, stuff is being thrown around in my yard",stow,clear
+S22,"I can hear glass breaking on cars all around, violent repeated strikes from above",stow,implied
+O25,"Those thin streaky clouds are miles up, down here it's completely still",operate,implied
+O22,"Looks like a painting out there, nothing moving, water like glass",operate,implied
+O24,"There's moisture coming down but the wind is absolutely nowhere",operate,implied
+B04,"Clouds are getting heavy and dark on that side, I dunno, it might just blow over",stow,borderline
+O13,"The haze is making everything look blurry, humidity is brutal, but quiet",operate,clear
+O22,"Backyard conditions are totally tranquil, no movement whatsoever",operate,implied
+S04,"emergency broadcast just interrupted everything, tornado warning issued nearby",stow,clear
+B04,"The sun's still visible but there's a definite dark mass creeping in from the west — could go either way",stow,borderline
+O29,"A car horn from several blocks away sounded like it was just around the corner",operate,implied
+O25,"You can see the sun just fine, just a faint haze way up if you squint",operate,implied
+O25,"Soft light today from some high thin clouds but calm as can be",operate,implied
+S22,"The sky is sending down something so heavy it's destroying car windows around me",stow,implied
+S17,"there are new circular impressions appearing across the hood of my car in real time",stow,implied
+S14,"Everything outside is getting glazed over with ice right now",stow,clear
+O27,"Every distant landmark is popping with detail right now.",operate,implied
+O28,"The grass isn't even moving much, occasional faint drift in the air.",operate,implied
+S30,"My dog literally body-blocked the door when I tried to take him for a walk",stow,implied
+O29,"Calm enough that distant traffic noise sounds like it's nearby — just dead still out",operate,implied
+B08,"Clouds definitely got heavier looking in the last bit but still clear of any actual weather",operate,borderline
+S18,"Lightweight stuff outside is basically airborne at this point",stow,implied
+O25,"Not a breath of wind, and the only clouds are those far-off feathery ones high above",operate,implied
+B04,"Western sky has this ominous-ish tinge to it, not panic-level dark yet but I'm second-guessing myself",stow,borderline
+S22,"The noise outside is like constant loud pops, my car windows are showing fractures",stow,implied
+S30,"He's been unusually restless, running room to room, then settling under the bed",stow,implied
+B04,"Hard to say for sure but the horizon to the west has gone pretty dark in the last little while",stow,borderline
+S02,"Huge hail just started, things are getting damaged out here",stow,clear
+O13,"Nothing going on weather-wise, just humid and hard to see far",operate,clear
+S02,"Ice the size of golf balls is falling hard right now",stow,clear
+O22,"Outside right now and it couldn't be calmer, perfectly still surface",operate,implied
+S14,"Freezing drizzle has turned into a full-on ice storm out here",stow,clear
+O28,"The trees are pretty much standing still, just warmth and calm.",operate,implied
+B03,"the air feels a little off and I think I heard thunder but it was super faint",stow,borderline
+S17,"something keeps smacking the tin roof and leaving marks",stow,implied
+S18,"Everything that isn't bolted down out there is moving",stow,implied
+O24,"Mild dampness outside, flags are hanging completely limp",operate,implied
+S19,"rooftops in my area are visibly being stripped apart",stow,implied
+S14,"The world outside looks like it was dipped in a giant ice bath",stow,clear
+S19,"the buildings on my street can't hold together in this",stow,implied
+S15,"There's a bowing line of storms showing on radar and it's headed straight here",stow,clear
+S17,"random impacts pocking the surface of my backyard equipment",stow,implied
+S23,"stuff is literally flying across my yard right now",stow,implied
+S19,"the sky is full of material that used to be attached to nearby houses",stow,implied
+S19,"looks like the house across the way is falling apart in this wind",stow,implied
+S18,"My heavy planters are actually shifting position right now",stow,implied
+O28,"Feels warm outside, maybe a light puff of air every now and then.",operate,implied
+O13,"Muggy and a bit hazy but I don't see anything threatening out there",operate,clear
+O24,"Outdoor surfaces are damp, it's otherwise a pretty calm morning",operate,implied
+S19,"roof covering from the house behind me just flew past my window",stow,implied
+O24,"Light spraying in the air but nothing is getting blown around",operate,implied
+O22,"It's like time stopped outside, zero movement on the water",operate,implied
+O28,"It's one of those lazy warm days with almost zero wind.",operate,implied
+S23,"the gusts are intense enough to shove things around the street",stow,implied
+S17,"my metal trash can lid is getting beat up by something falling from the sky",stow,implied
+O13,"Hazy skies this morning, kind of sticky outside",operate,clear
+O29,"It's that eerie quiet where you can hear everything from blocks away",operate,implied
+O25,"It's pretty calm outside, a few wispy streaks way overhead but nothing serious",operate,implied
+S18,"The table outside just walked itself into the railing",stow,implied
+S22,"The strikes on my car are so forceful the chassis is shaking, glass is gone",stow,implied
+B09,"Got some mild gusts coming through, waiting to see if it escalates",operate,borderline
+S30,"He's shaking behind the toilet — won't come out for treats even",stow,implied
+O22,"No wind whatsoever, the surface is as smooth as it gets",operate,implied
+O27,"The air is so transparent right now, distant objects look almost artificially sharp.",operate,implied
+O27,"I can count trees on that far ridge today, air is that clear.",operate,implied
+S17,"my entire driveway area sounds like a steel drum orchestra right now",stow,implied
+O28,"Relaxed kind of day, sun's doing its thing, barely a stir.",operate,implied
+S30,"He's been pressed against the back wall of his crate since this morning",stow,implied
+S15,"We've got damaging straight-line winds tearing through the neighborhood right now",stow,clear
+S14,"The gutters are loaded with ice and there's a glaze on every flat surface",stow,clear
+S18,"My umbrella stand tipped and now the whole setup is down",stow,implied
+B03,"there's a weird distant rumbling every few minutes, not sure if I'm imagining it",stow,borderline
+O27,"Perfectly clear overhead, not even a wisp of anything up there.",operate,implied
+O13,"Thick hazy atmosphere today, feels like walking through warm soup",operate,clear

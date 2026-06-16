@@ -1,0 +1,99 @@
+{
+  "positive_class": "stow",
+  "decision_rule": "stow if P(stow) >= 0.5",
+  "test_metrics": [
+    {
+      "model": "FFNN",
+      "accuracy": 0.8984375,
+      "precision (macro)": 0.9004803453622351,
+      "recall (macro)": 0.8926924758535713,
+      "F1 (macro)": 0.8957369965738575,
+      "ROC AUC": 0.9586529671290592
+    },
+    {
+      "model": "SVM",
+      "accuracy": 0.8859375,
+      "precision (macro)": 0.8899159147471809,
+      "recall (macro)": 0.8783039866449383,
+      "F1 (macro)": 0.8824000261780764,
+      "ROC AUC": 0.9582256846456536
+    },
+    {
+      "model": "AdaBoost",
+      "accuracy": 0.8609375,
+      "precision (macro)": 0.8714158701933763,
+      "recall (macro)": 0.8486923168647402,
+      "F1 (macro)": 0.8548564235460798,
+      "ROC AUC": 0.9330110497237568
+    },
+    {
+      "model": "CNN",
+      "accuracy": 0.8515625,
+      "precision (macro)": 0.8796620541937239,
+      "recall (macro)": 0.8328928017806749,
+      "F1 (macro)": 0.8415341991612781,
+      "ROC AUC": 0.9539230494057793
+    },
+    {
+      "model": "Decision Tree",
+      "accuracy": 0.821875,
+      "precision (macro)": 0.8188803949673515,
+      "recall (macro)": 0.8183353869390675,
+      "F1 (macro)": 0.8185995166631859,
+      "ROC AUC": 0.8183353869390675
+    },
+    {
+      "model": "LSTM",
+      "accuracy": 0.809375,
+      "precision (macro)": 0.8489712534656355,
+      "recall (macro)": 0.78516634206447,
+      "F1 (macro)": 0.7921989439618463,
+      "ROC AUC": 0.9235859930839858
+    }
+  ],
+  "per_tier_accuracy": {
+    "SVM": {
+      "clear": 0.95,
+      "implied": 0.9047619047619048,
+      "borderline": 0.675
+    },
+    "Decision Tree": {
+      "clear": 0.9214285714285714,
+      "implied": 0.8404761904761905,
+      "borderline": 0.55
+    },
+    "AdaBoost": {
+      "clear": 0.95,
+      "implied": 0.8571428571428571,
+      "borderline": 0.725
+    },
+    "FFNN": {
+      "clear": 0.9714285714285714,
+      "implied": 0.9095238095238095,
+      "borderline": 0.7125
+    },
+    "LSTM": {
+      "clear": 0.9214285714285714,
+      "implied": 0.8023809523809524,
+      "borderline": 0.65
+    },
+    "CNN": {
+      "clear": 0.9428571428571428,
+      "implied": 0.8642857142857143,
+      "borderline": 0.625
+    }
+  },
+  "unanimity_by_tier": {
+    "clear": 0.8357142857142857,
+    "implied": 0.6595238095238095,
+    "borderline": 0.35
+  },
+  "best_configs": {
+    "SVM": "{'svc__C': 1, 'svc__kernel': 'linear'}",
+    "Decision Tree": "{'tree__max_depth': None, 'tree__min_samples_leaf': 1}",
+    "AdaBoost": "{'ada__learning_rate': 1.0, 'ada__n_estimators': 400}",
+    "FFNN": "{'hidden': 64.0, 'dropout': 0.2, 'lr': 0.001, 'best epoch': 7.0}",
+    "LSTM": "{'units': 64, 'dropout': 0.5, 'trainable emb': True, 'best epoch': 3}",
+    "CNN": "{'filters': 64, 'kernel': 3, 'trainable emb': True, 'best epoch': 3}"
+  }
+}
